@@ -19,8 +19,8 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
-    }
+  "@/*": ["./*"]    // ✅ root folder
+   }
   },
   "include": [
     "next-env.d.ts",
